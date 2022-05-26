@@ -1,0 +1,1 @@
+The illustrative prototype is a simple prototype to depict product ideas in a low-fidelity form, potentially on disposable media.
