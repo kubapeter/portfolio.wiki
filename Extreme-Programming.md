@@ -1,0 +1,1 @@
+Extreme Programming is an [[Agile methodology]] that focuses on practices for effective software development, including [[pair programming]] and [[test-driven development]]. 
