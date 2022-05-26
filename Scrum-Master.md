@@ -1,0 +1,1 @@
+In [[Scrum]], Scrum Master is the role responsible for organizing and facilitating Scrum practices by the [[product owner]] and the [[development team]].
