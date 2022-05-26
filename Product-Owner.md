@@ -1,0 +1,1 @@
+In [[Scrum]], the product owner is the role responsible for the [[product backlog]].
