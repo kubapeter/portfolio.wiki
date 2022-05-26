@@ -1,0 +1,1 @@
+In software development, Kanban is a visual way to organize and track required work through their stages of completion.
