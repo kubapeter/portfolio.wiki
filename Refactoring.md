@@ -1,0 +1,1 @@
+Refactoring is a practice to restructure the internal design of the code without changing its behaviour. The goal of refactoring is usually to allow future changes to be easier.
