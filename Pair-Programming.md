@@ -1,0 +1,1 @@
+Pair programming is a practice where two developers work side-by-side on a task at the same computer.
