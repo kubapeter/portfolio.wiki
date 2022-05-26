@@ -1,0 +1,1 @@
+In [[Scrum]], the sprint is an iteration over a short time period, whereby an increment of working software is delivered to the client at the end for feedback.
