@@ -1,0 +1,1 @@
+A practice from Microsoft in which all software must be integrated at the end of the day.
