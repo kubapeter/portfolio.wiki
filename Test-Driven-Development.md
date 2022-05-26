@@ -1,0 +1,1 @@
+Test-driven development is a practice where tests are prepared for a required feature or functionality before its corresponding source code is written.
