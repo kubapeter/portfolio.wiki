@@ -1,7 +1,7 @@
 A **process** is an organization of the development of software into distinct phases or stages. A **process model** is a conceptual representation of the phases of a process. Any of such conceptualization highlights some aspects of the whole process by
-- drawing lines of demarcation into the otherwise monolithic phenomenon
-- thus designing clear steps and deliverables and 
-- creating a viewpoint that provides clarity for everyone involved
+- drawing **lines of demarcation** into the otherwise monolithic phenomenon
+  - thus assigning **clear steps** and **deliverables** to the phases and 
+  - creating a viewpoint that provides **clarity** for everyone involved
 
 # Classification
 1. **Life Cycle Process**: A process to develop and manage a software product from its initial conception to its retirement.
