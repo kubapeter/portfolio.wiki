@@ -1,4 +1,4 @@
-In [[process models|process model]] a task is a small, manageable unit of work to be completed.
+In [[process models|process model]] a task is a small, manageable unit of work to be completed. The completion is usually assigned to a [[role]]. 
 
 #### Examples
 
