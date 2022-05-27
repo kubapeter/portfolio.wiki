@@ -1,0 +1,1 @@
+A process is an organization of the development of software into distinct phases or stages.
