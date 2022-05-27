@@ -1,4 +1,8 @@
 Def.: A _process_ is an organization of the development of software into distinct phases or stages.
+
+# Classification
+1. **Life Cycle Process**: A process to develop and manage a software product from its initial conception to its retirement.
+2. **Sub-Process**: A smaller process within a larger process.
  
 # Structure
 
