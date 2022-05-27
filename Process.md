@@ -5,9 +5,9 @@ Def.: A _process_ is an organization of the development of software into distinc
 <img src="https://user-images.githubusercontent.com/59486906/170703497-99cdedbf-6e53-4e8a-a87b-48d85d066eea.PNG" width="300" align="right">
 
 [[Alberta]] proposes the following structure: 
-* processes can be broken up to phases, 
-* phases can be broken up to activities, 
-* activities can be broken up to tasks
+* a process can be broken up to phases, 
+* a phase can be broken up to activities, 
+* an activity can be broken up to tasks
 
 ## Example
 
