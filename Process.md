@@ -26,5 +26,5 @@ The verification and validation phase can consist of these activities:
 * Writing tests
 * Running tests
 
-Tasks are where the real work gets done. Tasks are the small, manageable units of work for the project.
+Tasks are where the real work gets done. Tasks are the small, manageable units of work for the project (e. g. test a given feature).
 
