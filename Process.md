@@ -2,6 +2,7 @@ A **process** is an organization of the development of software into distinct ph
 - drawing **lines of demarcation** into the otherwise monolithic phenomenon
   - thus assigning **clear steps** and **deliverables** to the phases and 
   - creating a viewpoint that provides **clarity** for everyone involved
+
 For some of the problems the highlighting (and hiding), offered by a process model, helps the solution, for others it may even set it back.
 
 # Classification
