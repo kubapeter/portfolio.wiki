@@ -15,12 +15,12 @@ A **process** is an organization of the development of software into distinct ph
 
 ## Example
 
-For example a process can consist of these phases
+For example a process can consist of these **phases**:
 * Specification
 * Design and Implementation
 * Verification and Validation
 
-The verification and validation phase can consist of these activities: 
+The verification and validation phase can consist of these **activities**: 
 * Writing test framework code
 * Designing tests
 * Writing tests
