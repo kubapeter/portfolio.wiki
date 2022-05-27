@@ -1,1 +1,1 @@
-In process models an activity is a set of related tasks. 
+In [[process models|process model]] an activity is a set of related tasks. 
