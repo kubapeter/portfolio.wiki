@@ -3,7 +3,7 @@ A **process model** is a conceptual representation of the phases of a [[process]
   - thus assigning **clear steps** and **deliverables** to the phases and 
   - creating a viewpoint that provides **clarity** for everyone involved
 
-Some problems become easier to solve by this highlighting (and hiding), others may even get more difficult because of it. **Choosing** the right process model for the given problem is a significant professional decision. 
+Some problems become easier to solve by this highlighting (and hiding), others may even get more difficult because of it. **Choosing** the right process model for the given problem is an important professional decision. 
 
 # Classification
 * **Linear process models** – phases that happen sequentially, one after another
