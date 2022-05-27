@@ -32,3 +32,8 @@ The verification and validation phase can consist of these activities:
 * Running tests
 
 Tasks are where the real work gets done. Tasks are the small, manageable units of work for the project.
+
+# Cookbook metaphor
+
+[[Alberta]] proposes the following metaphor. Most of the time the processes of software development are more like authoring a cookbook than following a specific recipe. It is not just following a set of steps to get the well defined result for certain. It requires continuous evaluation and decision making while moving through each phase of a given project. This continues well past the initial development project.
+
