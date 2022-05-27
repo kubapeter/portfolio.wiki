@@ -3,7 +3,7 @@ A **process** is an organization of the development of software into distinct ph
   - thus assigning **clear steps** and **deliverables** to the phases and 
   - creating a viewpoint that provides **clarity** for everyone involved
 
-For some of the problems the highlighting (and hiding), offered by a process model, helps the solution, for others it may even set it back.
+Some problems become easier to solve by this highlighting (and hiding), others may even get more difficult because of it. Choosing the right process model to the given problem is a significant professional decision. 
 
 # Classification
 1. **Life Cycle Process**: A process to develop and manage a software product from its initial conception to its retirement.
