@@ -5,6 +5,12 @@ A **process model** is a conceptual representation of the phases of a [[process]
 
 Some problems become easier to solve by this highlighting (and hiding), others may even get more difficult because of it. Choosing the right process model to the given problem is a significant professional decision. 
 
+# Classification
+* **Linear process models** – phases that happen sequentially, one after another
+* **Iterative process models** – phases that are repeated in cycles
+* **Parallel process models** – activities that occur concurrently
+
+
 # Cookbook metaphor
 
 [[Alberta]] proposes the following metaphor. Most of the time the processes of software development are more like authoring a cookbook than following a specific recipe. It is not just following a set of steps to get the well defined result for certain. It requires continuous evaluation and decision making while moving through each phase of a given project. This continues well past the initial development project.
