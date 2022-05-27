@@ -1,1 +1,5 @@
 In [[process models|process model]] a task is a small, manageable unit of work to be completed.
+
+# Dependency 
+
+In software development tasks are almost always interrelated. A task can dependent on another in a sense that the later must be finished before the former can be started. This relation gives a structure to the set of tasks. The right order of tasks is mainly specified by this structure. Not taking task dependencies into account can result in serious waste of resources. 
