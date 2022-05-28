@@ -1,5 +1,7 @@
 **Linear process models** are [[process models|process model]] that follow a series of phases, one by one, with no return to prior phases. The product is essentially specified, designed, developed, and released in that order, with no opportunity to revisit earlier phases. 
 
+Early linear process models subscribe to a **manufacturing view** of a software product. In essences, this means that it is machined and assembled according to certain requirements. Once produced, the product would **only require minor maintenance upkeep**, like an appliance. The emphasis falls on getting all the requirements specified “correctly” at the beginning of the process and not changing them afterwards.
+
 # Historic background
 
 In the early days of computing, the process of software development **did not favour quick experimentation**. Computers were not as prolific as they are now, and developing for them was much costlier. Computer code had to be written (or punched into cards) with meticulous attention to detail, and the time it took to compile the code was often significant and expensive. As a result, there was **more emphasis on detailed, upfront design**. Linear process models fit into this early way of thinking.
