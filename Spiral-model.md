@@ -14,7 +14,7 @@ Taken in order, the four phases represent one full iteration. Each subsequent it
 # Pros and cons
 
 ### Pros: 
-- development team to review their product with the client to gather feedback and improve the product
+- development team can review their product with the client to gather feedback and improve the product
 
 ### Cons: 
 - estimating work can be more difficult
