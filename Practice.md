@@ -1,1 +1,1 @@
-In project management *practices* are techniques, rules, or guidelines to make software development or management more effective.
+In [[project management]] *practices* are strategies used to execute processes more efficiently. 
