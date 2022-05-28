@@ -1,6 +1,6 @@
 A **life cycle process** is a process to develop and manage a software product from its initial conception to its retirement. Most widely known [[process models|process model]] are about life cycle processes. 
 
-According to [[Alberta]] most life cycle process models assumes following [[phases|phase]] and [[activities|activity]] in the phases: 
+According to [[Alberta]] most life cycle process models assumes following [[phases|phase]] and [[activities|activity]] under the phases: 
 1. specification phase
    - **Identifying ideas or needs**
    - **Eliciting requirements** - probe for them
