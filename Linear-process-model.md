@@ -13,6 +13,6 @@ Linear processes are **best suited** to projects where
 
 # Examples
 
-- [[Waterfall Model]]
-- [[V-Model]]
-- [[Sawtooth Model]]
+- [[Waterfall model]]
+- [[V-model]]
+- [[Sawtooth model]]
