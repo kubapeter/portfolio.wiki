@@ -4,7 +4,7 @@ The **Unified Process model** is a [[parallel process model]] of [[software deve
 
 The model allows for [[tasks|task]] done in one phase to also occur in another. So, a requirements task or activity can happen throughout all the phases instead of in just one. 
 
-The Unified Process model has four phases, with each phase having a distinct aim. The iterations cycle around phases 2, 3 and 4. Phase 1 only happens once.
+The Unified Process model has four phases, with each phase having a distinct aim. 
 1. **Inception phase** - goals: 
    - creation of basic use cases
    - definition of the project’s scope 
@@ -17,3 +17,5 @@ The Unified Process model has four phases, with each phase having a distinct aim
    - develop full use cases 
 4. **Transition phase** - goals: 
    - gathering analysing user feedback
+
+The iterations cycle around phases 2, 3 and 4. Phase 1 only happens once.Iterations also happen within phases; for example, the elaboration phase may lead to several iterations of design before the work product is ready for the construction phase.
