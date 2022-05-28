@@ -2,7 +2,7 @@ A **process** is an organization of the development of software into distinct ph
 
 # Classification
 1. **Life Cycle Process**: A process to develop and manage a software product from its initial conception to its retirement.
-2. **Sub-Process**: A smaller process within a larger process.
+2. **Sub-Process**: A smaller process within a larger process (e. g. process for finding and fixing bugs).
  
 # Structure
 
