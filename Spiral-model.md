@@ -1,1 +1,1 @@
-The **Spiral model** is an [[iterative process model]]. 
+The **Spiral model** is an [[iterative process model]]. The model, introduced by Barry Boehm in 1986, outlines a basic [[process]] in which development teams can design and successfully implement a software system by revisiting [[phases|phase]] of the process after they have been previously completed.
