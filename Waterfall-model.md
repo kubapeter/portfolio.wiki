@@ -1,0 +1,1 @@
+**Waterfall model** is a [[linear process model]].
