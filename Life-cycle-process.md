@@ -3,12 +3,12 @@ A **life cycle process** is a process to develop and manage a software product f
 According to [[Alberta]] most life cycle process models assumes following [[phases|phase]] and [[activities|activity]] in the phases: 
 1. specification phase
    - Identifying ideas or needs
-   - Eliciting requirements
-   - Expressing requirements
+   - Eliciting requirements - probe for them
+   - Expressing requirements - document them in a structured way
    - Prioritizing requirements
-   - Analyzing requirements
-   - Managing requirements
-   - Formulating potential approaches
+   - Analyzing requirements - check them for clarity, consistency, completeness
+   - Managing requirements - organize, reuse, reference them
+   - Formulating potential approaches - the product team outlines a strategy, consider alternatives, and further refine their next steps
 2. design and implementation phase
 3. verification and validation phase
 
