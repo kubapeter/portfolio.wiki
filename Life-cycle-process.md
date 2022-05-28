@@ -27,3 +27,12 @@ According to [[Alberta]] most life cycle process models assumes following [[phas
    - **Conducting reviews and audits**
    - **Demonstrating to clients**
    - **Conducting retrospectives**
+
+There are also some activities that are not bound to one of these phases. They are ongoing project management activities that generally occur in parallel to the activities discussed above. Typical examples are
+  - **Creating a process** - setting the initial phases for development
+  - **Setting standards** - defining clear sets of expectations on aspects of development like coding conventions, documentation levels, testing strategies, and when work should be considered done
+  - **Managing risks** - constant analysis and mitigation of potential risks, summarized in a [[risk plan]]
+  - **Performing estimations**
+  - **Allocating resources**
+  - **Making measurements**
+  - **Improving the process**
