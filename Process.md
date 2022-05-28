@@ -1,4 +1,4 @@
-A **process** is an organization of the development of software into distinct phases or stages. Conceptual models about the successful mode organization are called [[process models|process model]].
+A **process** is an organization of the development of software into distinct phases or stages. Conceptual models about the successful mode of this organization are called [[process models|process model]].
 
 # Classification
 1. **Life Cycle Process**: A process to develop and manage a software product from its initial conception to its retirement.
