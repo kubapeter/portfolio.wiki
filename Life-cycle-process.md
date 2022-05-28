@@ -12,10 +12,10 @@ According to [[Alberta]] most life cycle process models assumes following [[phas
 2. design and implementation phase
    - **Designing the architecture**
    - **Designing the database**
-   **- Designing interfaces**
-   **- Creating executable code**
-   **- Integrating functionality**
-   **- Documenting**
-   **- Implementation **
+   - **Designing interfaces**
+   - **Creating executable code**
+   - **Integrating functionality**
+   - **Documenting**
+   - **Implementation **
 3. verification and validation phase
 
