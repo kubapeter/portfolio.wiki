@@ -1,0 +1,1 @@
+The **V-model** is a [[linear process model]]. It adds a more complete focus on testing the product than the [[Waterfall model]]. 
