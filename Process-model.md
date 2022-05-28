@@ -7,8 +7,8 @@ Some problems become easier to solve by this highlighting (and hiding), others m
 
 # Classification
 - **[[Linear process models|linear process model]]** – phases that happen sequentially, one after another
-- **Iterative process models** – phases that are repeated in cycles
-- **Parallel process models** – activities that occur concurrently
+- **[[Iterative process models|Iterative process model]]** – phases that are repeated in cycles
+- **[[Parallel process models|Parallel process model]]** – activities that occur concurrently
 
 
 # Cookbook metaphor
