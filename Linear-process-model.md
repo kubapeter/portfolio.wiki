@@ -10,3 +10,9 @@ Linear processes are **best suited** to projects where
 - very little feedback or refinement is expected
 - well understood from the start, with 
 - little to no room for change.
+
+# Examples
+
+- [[Waterfall Model]]
+- [[V-Model]]
+- [[Sawtooth Model]]
