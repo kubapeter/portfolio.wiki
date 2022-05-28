@@ -1,1 +1,1 @@
-In [[project management]] **practices** are strategies used to execute processes more efficiently. 
+In [[project management]] **practices** are strategies used to execute processes more efficiently. Practices are often gathered into a [[methodology]].
