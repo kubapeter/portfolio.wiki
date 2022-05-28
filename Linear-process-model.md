@@ -1,0 +1,2 @@
+**Linear process models** are [[process models|process model]] follow a series of phases, one by one, with no return to prior phases. The product
+is essentially specified, designed, developed, and released in that order, with no opportunity to revisit earlier phases.  Linear processes are best suited to projects where very little feedback or refinement is expected. Successful projects following a linear process model are well understood from the start, with little to no room for change.
