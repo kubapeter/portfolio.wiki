@@ -1,1 +1,1 @@
-An **Agile practice** is a technique, rule, or guideline that is based on the [[Agile Manifesto]] to make software development or management more effective. A set of agile practices can form an [[Agile methodology]], like [[Scrum]] or [[Extreme Programming]]. 
+An **Agile practice** is a technique, rule, or guideline that is based on the [[Agile Manifesto]] to make software development or management more effective. A related set of agile practices can form an [[Agile methodology]]. 
