@@ -4,7 +4,7 @@
 
 In the early days of computing, the process of software development **did not favour quick experimentation**. Computers were not as prolific as they are now, and developing for them was much costlier. Computer code had to be written (or punched into cards) with meticulous attention to detail, and the time it took to compile the code was often significant and expensive. As a result, there was **more emphasis on detailed, upfront design**. Linear process models fit into this early way of thinking.
 
-Linear process models are a legacy from an era when computing power was relatively expensive compared to human labour. So, programming was efficient for computers, but not necessarily for people. The time elapsed between writing a line of code and seeing its result could be hours. Trying small programming experiments to quickly test out ideas were not practical. Linear process models fit into a mode of thinking—get things right the first time and avoid rework.
+Linear process models are a legacy from an era when **computing power was relatively expensive** compared to human labour. So, programming was efficient for computers, but not necessarily for people. The time elapsed between writing a line of code and seeing its result could be hours. Trying small programming experiments to quickly test out ideas were not practical. Linear process models fit into a mode of **thinking — get things right the first time and avoid rework**.
 
 # Pros and cons
 
