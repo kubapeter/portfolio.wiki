@@ -2,7 +2,7 @@
 
 The **Waterfall model** is a [[linear process model]], in which each [[phase]] produces an approved work product that is then used by the next phase. The work product flows into the next phase, and this continues until the end of the process, like a waterfall. There are modified variants of the Waterfall model that allow flows to prior phases, but the dominant flow is still forward and linear. 
 
-#Pros and cons
+# Pros and cons
 
 ### Pros: 
 - easy to understand
