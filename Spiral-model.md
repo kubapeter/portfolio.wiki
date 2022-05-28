@@ -13,6 +13,6 @@ Taken in order, the four
 phases represent one full iteration. Each
 subsequent iteration has the sequence of
 the four phases revisited, and each
-iteration results in a product prototype.
+iteration results in a [[product prototype]].
 
 
