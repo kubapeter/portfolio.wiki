@@ -1,1 +1,1 @@
-Parallel process models are [[process models|process model]] in which products are built in iterations [[phases|phase]] of phases (like in the case of [[iterative process models]])
+Parallel process models are [[process models|process model]] in which products are built in iterations [[phases|phase]] of phases (like in the case of [[iterative process models|Iterative process model]]), but parallel processes allow for more concurrency of activities.
