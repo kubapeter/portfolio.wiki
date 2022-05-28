@@ -1,0 +1,1 @@
+The **Spiral model** is an [[iterative process model]]. 
