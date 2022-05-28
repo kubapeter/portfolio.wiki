@@ -1,0 +1,1 @@
+A **risk plan** is course of action that outlines the solution if an issue should occur. Also known as an **action plan**.
