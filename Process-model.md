@@ -1,4 +1,4 @@
-A **process model** is a conceptual representation of the phases of a [[process]]. Any of such conceptualization highlights some aspects (and evidently hides others) of the whole process by
+A **process model** is a conceptual representation of the [[phases|phase]] of a [[process]]. Any of such conceptualization highlights some aspects (and evidently hides others) of the whole process by
 - drawing **lines of demarcation** into the otherwise monolithic phenomenon
   - thus assigning **clear steps** and **deliverables** to the phases and 
   - creating a viewpoint that provides **clarity** for everyone involved
