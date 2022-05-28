@@ -16,12 +16,12 @@ According to [[Alberta]] most life cycle process models assumes following [[phas
    - **Creating executable code**
    - **Integrating functionality**
    - **Documenting**
-   - **Implementation **
+   - **Implementation**
 3. Verification and validation phase
-  - **Developing test procedures**
-  - **Creating tests**
-  - **Executing tests**
-  - **Reporting evaluation results**
-  - **Conducting reviews and audits**
-  - **Demonstrating to clients**
-  - **Conducting retrospectives**
+   - **Developing test procedures**
+   - **Creating tests**
+   - **Executing tests**
+   - **Reporting evaluation results**
+   - **Conducting reviews and audits**
+   - **Demonstrating to clients**
+   - **Conducting retrospectives**
