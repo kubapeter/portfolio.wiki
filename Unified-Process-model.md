@@ -16,4 +16,4 @@ The Unified Process model has four phases, with each phase having a distinct aim
 3. **Construction phase** - goals: 
    - develop full use cases 
 4. **Transition phase** - goals: 
-   - gathering analising user feedback
+   - gathering analysing user feedback
