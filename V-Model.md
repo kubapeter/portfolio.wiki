@@ -14,5 +14,4 @@ The **V-model** is a [[linear process model]]. It adds a more complete focus on 
 
 ### Cons: 
 - not very adaptable to change
-- testing occurs late in the process, and defects found late tend to be more difficult and costly to fix
 - the client does not see the finished product until everything is virtually complete
