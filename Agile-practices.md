@@ -1,1 +1,0 @@
-**Agile practices** are the techniques, rules, or guidelines that are based on the [[Agile Manifesto]] to make software development or management more effective. A set of agile practices can form an [[Agile methodology]], like [[Scrum]] or [[Extreme Programming]]. 
