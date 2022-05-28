@@ -1,4 +1,6 @@
 In [[process models|process model]] a task is a small, manageable unit of work to be completed. The completion is usually assigned to a [[role]]. The intentional output of a task is called a **work product**.
+![task_role_resource_product_activity](https://user-images.githubusercontent.com/59486906/170822085-65f963ec-6faf-4916-9ee9-b79a6695ef48.PNG)
+
 
 #### Examples
 
