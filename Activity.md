@@ -2,10 +2,9 @@
 
 In [[process models|process model]] an activity is a set of related tasks.
 
+***
 
 # Examples
-
-***
 
 [[Alberta]] proposes a generalized [[life cycle process]]. In its 3rd phase (verification and validation) the main activities are :
 - Developing test procedures
