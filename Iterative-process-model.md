@@ -1,0 +1,1 @@
+**Iterative process models** are process models that repeat stages of the process. 
