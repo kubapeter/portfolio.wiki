@@ -6,6 +6,6 @@ Iterations allow for client feedback to be incorporated within the process as be
 exception. Iterative process models are readily amenable to [[Agile practices|Agile practice]], yet they also embody
 sequential portions reminiscent of [[linear process models|linear process model]].
 
-#Example
+# Example
 
 [[Spiral model]]
