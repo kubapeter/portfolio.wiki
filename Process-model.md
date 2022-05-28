@@ -5,10 +5,11 @@ A **process model** is a conceptual representation of the [[phases|phase]] of a 
 
 Some problems become easier to solve by this highlighting (and hiding), others may even get more difficult because of it. **Choosing** the right process model for the given problem is an important professional decision. 
 
-# Classification
-* **Linear process models** – phases that happen sequentially, one after another
-* **Iterative process models** – phases that are repeated in cycles
-* **Parallel process models** – activities that occur concurrently
+# Classification and examples
+- **Linear process models** – phases that happen sequentially, one after another
+  - [[Waterfall model]]
+- **Iterative process models** – phases that are repeated in cycles
+- **Parallel process models** – activities that occur concurrently
 
 
 # Cookbook metaphor
