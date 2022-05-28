@@ -2,8 +2,6 @@ A **life cycle process** is a process to develop and manage a software product f
 
 # Example
 
-<img src="https://user-images.githubusercontent.com/59486906/170824619-2bef7330-eab2-4582-b8eb-fa5f5f06bcc4.PNG" width="600" align="right">
-
 According to [[Alberta]] most life cycle process models assumes following [[phases|phase]] and [[activities|activity]] under the phases: 
 1. Specification phase
    - **Identifying ideas or needs**
@@ -13,6 +11,9 @@ According to [[Alberta]] most life cycle process models assumes following [[phas
    - **Analyzing requirements** - check them for clarity, consistency, completeness
    - **Managing requirements** - organize, reuse, reference them
    - **Formulating potential approaches** - the product team outlines a strategy, consider alternatives, and further refine their next steps
+
+<img src="https://user-images.githubusercontent.com/59486906/170824619-2bef7330-eab2-4582-b8eb-fa5f5f06bcc4.PNG" width="600" align="right">
+
 2. Design and implementation phase
    - **Designing the architecture**
    - **Designing the database**
