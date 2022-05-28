@@ -14,7 +14,7 @@ According to [[Alberta]] most life cycle process models assumes following [[phas
 
 <img src="https://user-images.githubusercontent.com/59486906/170824619-2bef7330-eab2-4582-b8eb-fa5f5f06bcc4.PNG" width="600" align="right">
 
-2. Design and implementation phase
+### 2. Design and implementation phase
    - **Designing the architecture**
    - **Designing the database**
    - **Designing interfaces**
@@ -22,7 +22,7 @@ According to [[Alberta]] most life cycle process models assumes following [[phas
    - **Integrating functionality**
    - **Documenting**
    - **Implementation**
-3. Verification and validation phase
+### 3. Verification and validation phase
    - **Developing test procedures**
    - **Creating tests**
    - **Executing tests**
