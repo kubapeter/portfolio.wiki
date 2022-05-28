@@ -9,7 +9,7 @@ A **process** is an organization of the development of software into distinct ph
 <img src="https://user-images.githubusercontent.com/59486906/170703497-99cdedbf-6e53-4e8a-a87b-48d85d066eea.PNG" width="300" align="right">
 
 [[Alberta]] proposes the following structure: 
-* a process can be broken up to phases, 
+* a process can be broken up to [[phases|phase]], 
 * a phase can be broken up to [[activities|activity]], 
 * an activity can be broken up to [[tasks|task]]
 
