@@ -1,4 +1,4 @@
-[[File:https://upload.wikimedia.org/wikipedia/commons/3/30/O_lend%C3%A1rio_Barry_Boehm.jpg|thumb|Barry Boehm]]
+[[File:Barry_Boehm.jpg|thumb|link=https://upload.wikimedia.org/wikipedia/commons/3/30/O_lend%C3%A1rio_Barry_Boehm.jpg|Barry Boehm]]
 
 <img src="https://user-images.githubusercontent.com/59486906/170838658-f52ab180-0232-469c-a8e5-6e3a2422c638.PNG" width="400" align="right">
 
