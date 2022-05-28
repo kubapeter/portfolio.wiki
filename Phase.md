@@ -1,0 +1,1 @@
+In [[process models|process model]] a **phase** is a distinct period or stage in a process.
