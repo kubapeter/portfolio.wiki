@@ -15,6 +15,7 @@ Taken in order, the four phases represent one full iteration. Each subsequent it
 
 ### Pros: 
 - development team can review their product with the client to gather feedback and improve the product
+- using a repetitive process to make further refinements is a clear advantage over the earlier [[linear models|linear process model]]
 
 ### Cons: 
 - estimating work can be more difficult
