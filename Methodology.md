@@ -1,1 +1,1 @@
-In [[software development]] a **methodology** is a defined set of practices. The elements of the set are chosen to strengthen each other. Usually the practices of a particular methodology adhere to a unifying theory or philosophy. 
+In [[software development]] a **methodology** is a defined set of practices. The elements of the set are chosen to strengthen each other. Usually the practices of a particular methodology adhere to a unifying theory or philosophy. For example any [[Agile methodology]] consists of practices that are in accordance with the [[Agile Manifesto]].
