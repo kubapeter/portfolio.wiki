@@ -1,0 +1,1 @@
+Parallel process models are [[process models|process model]] in which products are built in iterations [[phases|phase]] of phases (like in the case of [[iterative process models]])
