@@ -9,10 +9,14 @@ A simplified version of the model has four phases:
 3. develop and test 
 4. plan the next iteration
 
-Taken in order, the four
-phases represent one full iteration. Each
-subsequent iteration has the sequence of
-the four phases revisited, and each
-iteration results in a [[product prototype]].
+Taken in order, the four phases represent one full iteration. Each subsequent iteration has the sequence of the four phases revisited, and each iteration results in a [[product prototype]]. Early iterations lead to product ideas and concepts, while later iterations lead to working software prototypes. 
 
+# Pros and cons
 
+### Pros: 
+- development team to review their product with the client to gather feedback and improve the product
+
+### Cons: 
+- estimating work can be more difficult
+- lengthy iterations can introduce more uncertainty in estimate
+- requires much analytical expertise to assess risks
