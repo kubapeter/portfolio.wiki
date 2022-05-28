@@ -1,4 +1,4 @@
-In [[process models|process model]] a task is a small, manageable unit of work to be completed. The aimed output of a task is called a **work product**. The completion is usually assigned to a [[role]]. 
+In [[process models|process model]] a task is a small, manageable unit of work to be completed. The intentional output of a task is called a **work product**. The completion is usually assigned to a [[role]]. 
 
 #### Examples
 
