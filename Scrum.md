@@ -9,8 +9,4 @@ The **three pillars of scrum** summarize the base values of the philosophy of sc
 
 # Timeline
 
-The project timeline consists of a sequence of consecutive [[sprints|sprint]]. At fixed points of every sprint the following [[Scrum events]] take place: 
-- Sprint planning
-- Daily scrums
-- Sprint review
-- Sprint retrospective
+The project timeline consists of a sequence of consecutive [[sprints|sprint]]. At fixed points of every sprint the following [[Scrum events]] (like [[sprint review]] or [[daily scrum]]) take place. 
