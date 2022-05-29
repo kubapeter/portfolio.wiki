@@ -2,12 +2,16 @@ The **prototype** is a preliminary form or version of the software product, from
 
 # Classification
 
-One of the courses<sup>[[1]](#myfootnote1)</sup>: Footnote content goes here covers the following 
+One of the courses<sup>[[1]](#myfootnote1)</sup> details the following types:
+- Illustrative prototype
+- Exploratory prototype
+- Throwaway prototype
+- Incremental prototype
+- Evolutionary prototype
 
 
 
 
-
-
+# References
 
 <a name="myfootnote1">1</a>. [University of Alberta: Software Processes and Agile Practices](https://github.com/kubapeter/portfolio/tree/54adc9f77b2a8a99813380212e2ead40292bde30/Coursera%20Courses/Specializations/Software%20Product%20Management/Software%20Processes%20and%20Agile%20Practices)
