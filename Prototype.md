@@ -1,4 +1,4 @@
-The **prototype** is a preliminary form or version of the software product, from which other forms are developed. 
+In [[software development]] a **prototype** is a preliminary form or version of the software product, from which other forms are developed. 
 
 # Classification
 
