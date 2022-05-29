@@ -1,4 +1,4 @@
-**Continuous delivery** is a [[practice]] to produce valuable software in short iterations to ensure that the software can be reliably released at any time.
+**Continuous delivery** is a [[practice]] to produce valuable software in short iterations to ensure that (some prototype of) the software can be reliably released at any time.
 
 The practice of continuous delivery fits well with [[iterative process models|iterative process model]]. 
 
