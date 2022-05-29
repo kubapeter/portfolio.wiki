@@ -1,1 +1,0 @@
-Continuous Integration is a practice where developers combine their code frequently into a shared repository to detect build issues or incompatibilities early.
