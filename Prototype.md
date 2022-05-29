@@ -3,11 +3,11 @@ In [[software development]] a **prototype** is a preliminary form or version of 
 # Classification
 
 One of the courses<sup>[[1]](#myfootnote1)</sup> details the following types:
-- Illustrative prototype
-- Exploratory prototype
-- Throwaway prototype
-- Incremental prototype
-- Evolutionary prototype
+- [[Illustrative prototype]]
+- [[Exploratory prototype]]
+- [[Throwaway prototype]]
+- [[Incremental prototype]]
+- [[Evolutionary prototype]]
 
 
 
