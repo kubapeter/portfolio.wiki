@@ -1,1 +1,1 @@
-.
+When a product is built and released in increments, every release is an **incremental prototype**.
