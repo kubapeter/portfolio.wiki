@@ -1,4 +1,4 @@
-If a software product is developed using [[continuous delivery]], valuable versions of the software are produced in short iterations. Such valuable version is an **evolutionary prototype** if it has all the features of the product, even though some features may need to “evolve” or be refined.
+If a software product is developed using [[continuous delivery]], valuable versions of the software are produced in short iterations. Such valuable version is an **evolutionary prototype** if it has **all the features** of the product, even though some features may need to “evolve” or be refined.
 
 
 If a software product is developed with an [[iterative process|iterative process model]] at the end of an iteration a working version of the product may be produced. This working version is an **evolutionary prototype** if it has all the features of the product, even though some features may need to “evolve” or be refined.
