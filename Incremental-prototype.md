@@ -1,1 +1,3 @@
-When a product is built and released in increments, every release is an **incremental prototype**.
+If a software product is developed with an [[iterative process|iterative process model]] at the end of each iteration a working version of the product is produced. This working version is an **incremental prototype** if it has the most important features of the prioritized feature list. Later iterations will include more features from this list. 
+
+The incremental prototype is very similar to the [[evolutionary prototype]]. The main difference is that the incremental prototype may not have many of the features originally planned. In fact, the first-generation incremental prototype may only have  “must do” features and nothing else. On the other hand the features an incremental prototype has may be the final or almost final version of the feature. A feature of an evolutionary prototype may need several major upgrades to obtain its final form. 
