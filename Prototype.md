@@ -2,7 +2,7 @@ The **prototype** is a preliminary form or version of the software product, from
 
 # Classification
 
-One of the courses <a name="myfootnote1">1</a>: Footnote content goes here covers the following 
+One of the courses<sup>[1](#myfootnote1)</sup>: Footnote content goes here covers the following 
 
 
 
