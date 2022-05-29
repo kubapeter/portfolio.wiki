@@ -3,8 +3,8 @@ In [[software development]] a **prototype** is a preliminary form or version of 
 # Classification
 
 One of the courses<sup>[[1]](#myfootnote1)</sup> details the following types:
-- [[Illustrative prototype]]
-- [[Exploratory prototype]]
+- [[Illustrative prototype]] - what will it look like?
+- [[Exploratory prototype]] - how realizable it is to develop the product?
 - [[Throwaway prototype]]
 - [[Incremental prototype]]
 - [[Evolutionary prototype]]
