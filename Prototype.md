@@ -1,5 +1,7 @@
 In [[software development]] a **prototype** is a preliminary form or version of the software product, from which other forms are developed. 
 
+The core idea behind all prototyping is to **gain feedback** on versions of the product, in order to make informed decisions about the product’s future.
+
 # Classification
 
 One of the courses<sup>[[1]](#myfootnote1)</sup> details the following types:
