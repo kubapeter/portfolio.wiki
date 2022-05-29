@@ -4,3 +4,5 @@ The three pillars of scrum summarize the base values of the philosophy of scrum.
 - **Transparency** - anyone can see any part of the project
 - **Inspection** -  frequent inspection of work products and progress to detect undesirable deviations from expectation
 - **Adaptation** - if deviation is detected, the team must adapt and adjust to correct the problem
+
+The project timeline consists of a sequence of consecutive [[sprints|sprint]].
