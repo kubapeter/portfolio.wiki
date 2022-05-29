@@ -18,4 +18,4 @@ The Unified Process model has four phases, with each phase having a distinct aim
 4. **Transition phase** - goals: 
    - gathering analysing user feedback
 
-The iterations circle around phases 2, 3 and 4. Phase 1 only happens once. Iterations also happen within phases; for example, the elaboration phase may lead to several iterations of design before the work product is ready for the construction phase.
+The iterations circle around phases 2, 3 and 4. Phase 1 happens only once. Iterations also happen within phases; for example, the elaboration phase may lead to several iterations of design before the work product is ready for the construction phase.
