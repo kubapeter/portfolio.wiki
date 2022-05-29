@@ -1,1 +1,0 @@
-A practice to produce valuable software in short iterations to ensure that the software can be reliably released at any time.
