@@ -11,6 +11,11 @@ A simplified version of the model has four phases:
 
 Taken in order, the four phases represent one full iteration. Each subsequent iteration has the sequence of the four phases revisited, and each iteration results in a [[product prototype]]. Early iterations lead to product ideas and concepts, while later iterations lead to working software prototypes. 
 
+# Iterations and prototypes
+- The first iteration may be the creation of an [[illustrative prototype]]. 
+- Subsequent iterations could build on the illustrative prototype with either an [[incremental|incremental prototype]] or an [[evolutionary prototype]] approach
+
+
 # Pros and cons
 
 ### Pros: 
