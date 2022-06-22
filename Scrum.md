@@ -1,4 +1,4 @@
-An iterative and incremental [[Agile methodology]] for managing software development.
+Scrum is an iterative and incremental [[Agile methodology]] for managing software development.
 
 # Values
 
