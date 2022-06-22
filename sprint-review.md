@@ -1,0 +1,1 @@
+A **sprint review** is a [[scrum event]] that happens at the end of a [[sprint]] to show the working software to the client and gain feedback. 
