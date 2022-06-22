@@ -1,0 +1,2 @@
+<img width="156" alt="Scrum_roles" src="https://user-images.githubusercontent.com/59486906/175092029-c2a2cfef-9fa1-4bde-8d3f-c1775fb6fc63.PNG">
+[[Scrum]] defines five roles.
