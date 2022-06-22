@@ -6,3 +6,5 @@
 - [[Scrum master]]
 - Stakeholders
 - Users
+
+The first three roles are collectively called as the [[scrum team]].
