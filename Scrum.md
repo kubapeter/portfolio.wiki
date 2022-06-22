@@ -13,4 +13,4 @@ The project timeline consists of a sequence of consecutive [[sprints|sprint]]. A
 
 # Scrum roles
 
-Scrum defines its [[own|Scrum role]] set of [[roles]] for a scrum team. 
+Scrum defines its [[own|Scrum role]] set of [[roles|role]] for a scrum team. 
