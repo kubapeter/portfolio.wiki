@@ -13,7 +13,7 @@ Taken in order, the four phases represent one full iteration. Each subsequent it
 
 # Iterations and prototypes
 - The first iteration may be the creation of an [[illustrative prototype]]. 
-- Subsequent iterations could build on the illustrative prototype with either an [[incremental|incremental prototype]] or an [[evolutionary prototype]] approach
+- Subsequent iterations could build on this illustrative prototype with either an [[incremental|incremental prototype]] or an [[evolutionary prototype]] approach
 
 
 # Pros and cons
