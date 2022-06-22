@@ -1,0 +1,1 @@
+A **sprint retrospective** is a [[scrum event]]. Its goal is to reflect and review the development of a product and its process to identify lessons learned to improve future work.

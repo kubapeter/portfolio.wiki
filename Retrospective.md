@@ -1,1 +1,0 @@
-A retrospective is a way to reflect and review the development of a product and its process to identify lessons learned to improve future work.
