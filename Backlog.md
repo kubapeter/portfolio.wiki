@@ -1,1 +1,0 @@
-In [[Scrum]], a backlog is a prioritized list of features and functionalities for a product, maintained by the [[product owner]].
