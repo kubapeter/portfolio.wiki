@@ -1,0 +1,1 @@
+In [[Scrum]] the definition of "Done" is a well defined agreement between the members of the [[scrum team]] about the when a requirement for a feature can be considered done. To get a requirement done requires much more communication, integration, and synchronization by the team members than one without experience in software development would think.
