@@ -9,4 +9,4 @@ Each role on a team is defined by a **set of specific skills** that are needed t
 * Programmer
 * Tester
 * Project manager
-* [[Product owner]]
+* The [[scrum]] [[methodology]] has its [[own set of roles|scrum role]]
