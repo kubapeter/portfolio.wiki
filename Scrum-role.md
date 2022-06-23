@@ -8,3 +8,7 @@
 - Users
 
 The first three roles together are called the [[scrum team]].
+
+# Relationship with non-scrum roles
+
+In a large organization or a large product, the client, software product manager, product owner, and scrum master can be all different people. In a small start-up company, there may be significant overlap.
