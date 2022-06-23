@@ -1,0 +1,1 @@
+In [[scrum]] the development team consists of the developers on a [[scrum team]]. 
