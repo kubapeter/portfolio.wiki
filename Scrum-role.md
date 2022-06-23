@@ -7,4 +7,4 @@
 - Stakeholders
 - Users
 
-The first three roles are collectively called as the [[scrum team]].
+The first three roles together are called the [[scrum team]].
