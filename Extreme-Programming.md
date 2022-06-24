@@ -14,4 +14,6 @@ The underlying philosophy of extreme programming declares that
 
 # Practices
 
+If an organization wants to apply XP the main focus is usually on following the 12 practices that XP consists of.
+
 
