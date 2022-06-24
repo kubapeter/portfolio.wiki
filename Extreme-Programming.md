@@ -1,3 +1,5 @@
+<img width="480" alt="12 principles of XP" src="https://user-images.githubusercontent.com/59486906/175492598-8b36daaf-d3b6-4a16-a158-b5c63b02f40a.PNG" align="right">
+
 **Extreme Programming** (sometimes referred to as XP) is an [[Agile methodology]] that focuses on [[practices|practice]] for effective software development. The main goals of the methodology are
 - constantly delivering software
 - responding to change 
@@ -12,4 +14,4 @@ The underlying philosophy of extreme programming declares that
 
 # Practices
 
-<img width="500" alt="12 principles of XP" src="https://user-images.githubusercontent.com/59486906/175492598-8b36daaf-d3b6-4a16-a158-b5c63b02f40a.PNG" align="right">
+
