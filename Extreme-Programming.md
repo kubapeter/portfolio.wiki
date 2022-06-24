@@ -7,8 +7,7 @@
 - foster respect and courage
 
 The underlying philosophy of extreme programming declares that 
-- everyone is valued and respected for what they individually bring to the project, and that 
-- everyone is considered equal, so that the client, software product manager, and development team members are all on the same level, working together
+- everyone is **valued and respected** for what they individually bring to the project, and that 
+- everyone is **considered equal**, so that the client, software product manager, and development team members are all on the same level, working together
 
-
- including [[pair programming]] and [[test-driven development]]. 
+# Practices
