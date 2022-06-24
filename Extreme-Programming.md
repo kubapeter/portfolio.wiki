@@ -12,4 +12,4 @@ The underlying philosophy of extreme programming declares that
 
 # Practices
 
-<img width="272" alt="12 principles of XP" src="https://user-images.githubusercontent.com/59486906/175492598-8b36daaf-d3b6-4a16-a158-b5c63b02f40a.PNG" align="right">
+<img width="400" alt="12 principles of XP" src="https://user-images.githubusercontent.com/59486906/175492598-8b36daaf-d3b6-4a16-a158-b5c63b02f40a.PNG" align="right">
